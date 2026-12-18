@@ -33,12 +33,12 @@ A timeline of what I have built, newest first. Most of this work is company or a
 |---|---|---|
 | Aug 2026 | [**Smart Door Lock & Security System**](projects/smart-door-lock-security/README.md) 🔒<br/><sub>Telegram-controlled door access with hardware integration, video alerts and audit logging.</sub> | Python, FastAPI, Telegram Bot API, ZKTeco access control |
 | Jul – Aug 2026 | [**Retail People Counting & Queue Analytics**](projects/retail-people-counting/README.md) 🔒<br/><sub>Real-time computer-vision analytics on live store cameras for a major retail chain.</sub> | Python, YOLOv8 / TensorRT, ByteTrack, InsightFace |
+| Feb – Jul 2026 | [**Jarvis — Personal AI Assistant**](projects/jarvis-personal-assistant/README.md) 🔒<br/><sub>Autonomous assistant for scheduling, real-time questions and system automation.</sub> | Python, Claude, n8n, REST APIs |
+| Feb – Jul 2026 | [**MGI Order Agent & Resort Booking Agent**](projects/mgi-order-resort-booking-agents/README.md) 🔒<br/><sub>Enterprise AI agents for supply-chain ordering and resort reservations.</sub> | n8n, LangChain, Generative AI, Zapier |
 | Jul 2026 | [**WhatsApp AI Agent (n8n)**](projects/whatsapp-ai-agent/README.md) 🔒<br/><sub>Automated WhatsApp messaging and AI replies driven by Google Sheets.</sub> | n8n, OpenAI, WhatsApp Business API, Google Sheets |
+| Feb – Jul 2026 | [**Cross-Platform Mobile Apps**](projects/flutter-mobile-apps/README.md) 🔒<br/><sub>Flutter apps with real-time data sync and cloud backends.</sub> | Flutter, Dart, Firebase |
 | Jun 2026 | [**AI Camera & Face-Recognition NVR Planning**](projects/ai-camera-face-recognition-planning/README.md) 🔒<br/><sub>Hardware design and costing for AI entry/exit monitoring.</sub> | Edge AI (DEEPX NPU), IP cameras, NVR, Face recognition |
-| Apr – May 2026 | [**Jarvis — Personal AI Assistant**](projects/jarvis-personal-assistant/README.md) 🔒<br/><sub>Autonomous assistant for scheduling, real-time questions and system automation.</sub> | Python, Claude, n8n, REST APIs |
-| Apr – May 2026 | [**MGI Order Agent & Resort Booking Agent**](projects/mgi-order-resort-booking-agents/README.md) 🔒<br/><sub>Enterprise AI agents for supply-chain ordering and resort reservations.</sub> | n8n, LangChain, Generative AI, Zapier |
 | May 2026 | [**Line-Crossing Object Detection**](projects/line-crossing-detection/README.md) 🔒<br/><sub>Counts objects that cross a user-drawn line in a video.</sub> | Python, YOLOv8 (Ultralytics), OpenCV, Tkinter |
-| Apr – May 2026 | [**Cross-Platform Mobile Apps**](projects/flutter-mobile-apps/README.md) 🔒<br/><sub>Flutter apps with real-time data sync and cloud backends.</sub> | Flutter, Dart, Firebase |
 | Mar 2026 | [**Face Matching — Employee Photo ↔ National ID Verification**](projects/face-matching/README.md) 🔒<br/><sub>Verifies that an employee's photo matches the face on their national ID card.</sub> | Python, OpenCV, Face detection, Face embeddings |
 | Feb 2026 | [**Clinical AI — SOAP Note Generator**](projects/clinical-soap-note-generator/README.md) 🔒<br/><sub>Turns doctor–patient conversations into structured SOAP clinical notes.</sub> | Python, LLMs, NLP |
 

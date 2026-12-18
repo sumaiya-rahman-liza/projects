@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **When** | Apr – May 2026 |
+| **When** | Feb – Jul 2026 |
 | **Context** | AI Intern — Upstra Communications |
 | **My role** | Designed and built. |
 | **Tech** | `Python` `Claude` `n8n` `REST APIs` |

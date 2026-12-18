@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **When** | Apr – May 2026 |
+| **When** | Feb – Jul 2026 |
 | **Context** | AI Intern — Upstra Communications |
 | **My role** | Developer. |
 | **Tech** | `Flutter` `Dart` `Firebase` |
