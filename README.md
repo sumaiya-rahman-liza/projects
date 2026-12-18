@@ -2,7 +2,7 @@
 
 A timeline of what I have built, newest first. Most of this work is company or academic code, so **this repository contains descriptions only, not source code**.
 
-👉 Profile: [github.com/lizarahmanagi](https://github.com/lizarahmanagi)
+👉 Profile: [github.com/sumaiya-rahman-liza](https://github.com/sumaiya-rahman-liza)
 
 | | |
 |---|---|

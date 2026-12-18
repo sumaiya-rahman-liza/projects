@@ -8,7 +8,7 @@
 | **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Sole developer. |
 | **Tech** | `Python` `Pandas` `PyPDF2` `LangChain` `Groq LLM` `Docker` |
-| **Code** | [View source](https://github.com/lizarahmanagi/anwar-vessel-intelligence) |
+| **Code** | [View source](https://github.com/sumaiya-rahman-liza/anwar-vessel-intelligence) |
 
 ## Key features
 - Downloads the latest port authority PDF and extracts vessel records to CSV
