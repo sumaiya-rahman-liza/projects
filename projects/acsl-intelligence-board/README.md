@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| **When** | Dec 2026 |
-| **Context** | Anwar Group of Industries — Digital Transformation |
+| **When** | Nov – Dec 2026 |
+| **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Designed and built the platform end-to-end: data layer, KPI semantics, backend API and dashboard. |
 | **Tech** | `Python` `React` `Microsoft Fabric` `Google Sheets API` `Docker` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |

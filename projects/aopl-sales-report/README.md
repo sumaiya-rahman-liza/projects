@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | Nov 2026 |
-| **Context** | Anwar Group of Industries — Digital Transformation |
+| **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Sole developer: data integration, KPI logic, HTML email design, scheduling and tests. |
 | **Tech** | `Python` `Google Drive API` `REST APIs` `SMTP` `Docker` `pytest` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |

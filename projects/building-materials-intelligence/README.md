@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | Oct 2026 |
-| **Context** | Anwar Group of Industries — Digital Transformation |
+| **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Developer. |
 | **Tech** | `Python` `FastAPI` `Web scraping` `Docker` `GitHub Actions` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |

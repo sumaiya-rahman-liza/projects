@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | Oct 2026 |
-| **Context** | Anwar Group of Industries — Digital Transformation |
+| **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Sole developer. |
 | **Tech** | `Python` `Pandas` `PyPDF2` `LangChain` `Groq LLM` `Docker` |
 | **Code** | [View source](https://github.com/lizarahmanagi/anwar-vessel-intelligence) |

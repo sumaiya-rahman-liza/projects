@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | Nov 2026 |
-| **Context** | Anwar Group of Industries — Digital Transformation |
+| **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Sole developer. |
 | **Tech** | `PHP 8` `MySQL` `Docker` `Cron` `Dokploy` |
 | **Code** | [View source](https://github.com/lizarahmanagi/marketing-report-automation) |

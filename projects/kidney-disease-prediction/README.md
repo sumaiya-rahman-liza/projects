@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | Jan 2025 |
-| **Context** | Research — Machine Learning & Explainable AI |
+| **Context** | Research & Thesis — Machine Learning & Explainable AI |
 | **My role** | Researcher. |
 | **Tech** | `Python` `Pandas` `scikit-learn` `Jupyter` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |

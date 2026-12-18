@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | Sep – Nov 2026 |
-| **Context** | Anwar Group of Industries — Digital Transformation |
+| **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Developer: rebuilt the system as plain PHP + MySQL for cPanel hosting. |
 | **Tech** | `PHP 8` `MySQL` `Docker` `Excel import` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |

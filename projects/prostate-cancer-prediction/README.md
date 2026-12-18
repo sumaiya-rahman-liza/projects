@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | 2025 |
-| **Context** | Research — Machine Learning & Explainable AI |
+| **Context** | Research & Thesis — Machine Learning & Explainable AI |
 | **My role** | First author. |
 | **Tech** | `Python` `scikit-learn` `Ensemble learning` `SHAP` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |

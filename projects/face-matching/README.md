@@ -1,19 +1,19 @@
-# AI Face Matching
+# Face Matching — Employee Photo ↔ National ID Verification
 
-> Face detection and verification: compares a captured face against registered identities.
+> Verifies that an employee's photo matches the face on their national ID card.
 
 | | |
 |---|---|
-| **When** | 2026 |
+| **When** | Mar 2026 |
 | **Context** | AI Intern — Upstra Communications |
 | **My role** | Developer. |
-| **Tech** | `Python` `OpenCV` `Deep-learning face embeddings` |
+| **Tech** | `Python` `OpenCV` `Face detection` `Face embeddings` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |
 
 ## Key features
-- Face detection in images and live camera feed
-- Embedding-based face comparison with a similarity threshold
-- Registration of known faces and identity verification
+- Detects and crops faces from employee photos and ID-card images
+- Compares face embeddings with a similarity threshold
+- Tested on a real dataset of 139 employees
 
 
 ---

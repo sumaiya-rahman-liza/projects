@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **When** | Sep – Dec 2026 |
-| **Context** | Anwar Group of Industries — Digital Transformation |
+| **Context** | AI Engineer — Anwar Group of Industries |
 | **My role** | Main developer (170+ commits). |
 | **Tech** | `PHP 8` `MySQL` `Bootstrap 5` `SheetJS` |
 | **Code** | 🔒 Source code is private (company / academic work). This page describes the project only. |
