@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **When** | 2025 |
+| **When** | Feb – Jun 2025 |
 | **Context** | Research & Thesis — Machine Learning & Explainable AI |
 | **My role** | First author. |
 | **Tech** | `Python` `scikit-learn` `XGBoost` `SMOTE` `SHAP` `LIME` |
