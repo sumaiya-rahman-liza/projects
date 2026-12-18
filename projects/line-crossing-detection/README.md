@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **When** | 2026 |
+| **When** | May 2026 |
 | **Context** | AI Intern — Upstra Communications |
 | **My role** | Designed and built. |
 | **Tech** | `Python` `YOLOv8 (Ultralytics)` `OpenCV` `Tkinter` |
